@@ -68,7 +68,7 @@ Settings live in [`Config.kt`](src/test/kotlin/config/Config.kt); each one is an
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `APPIUM_URL` | `http://127.0.0.1:4723` | Appium server. When set, `run-tests.sh` uses it and starts none. |
+| `APPIUM_URL` | `http://127.0.0.1:4723` | Appium server. When set, `run-tests.sh` uses that server instead of starting its own. |
 | `APP_PATH` | `apps/my-demo-app.apk` | APK under test. |
 | `DEVICE_UDID` | the only connected device | Device serial from `adb devices`. |
 | `AVD_NAME` | not set | Emulator that Appium starts itself when it is not running. |
