@@ -1,0 +1,21 @@
+[versions]
+kotlin = "2.5.0"
+appium-java-client = "11.1.0"
+# java-client asks for a version range of Selenium; "strictly" keeps Gradle from picking a newer one.
+selenium = { strictly = "4.54.0" }
+junit = "6.1.3"
+slf4j = "2.0.20"
+ktlint-gradle = "15.0.1"
+
+[libraries]
+appium-java-client = { module = "io.appium:java-client", version.ref = "appium-java-client" }
+selenium-api = { module = "org.seleniumhq.selenium:selenium-api", version.ref = "selenium" }
+selenium-support = { module = "org.seleniumhq.selenium:selenium-support", version.ref = "selenium" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+slf4j-simple = { module = "org.slf4j:slf4j-simple", version.ref = "slf4j" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint-gradle" }

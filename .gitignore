@@ -1,0 +1,18 @@
+# Build output and Gradle caches
+build/
+.gradle/
+.kotlin/
+
+# Appium server and driver, restored by `npm ci`
+node_modules/
+
+# App under test, fetched by scripts/download-app.sh
+apps/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store

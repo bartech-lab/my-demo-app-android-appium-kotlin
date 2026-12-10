@@ -1,0 +1,12 @@
+{
+  "name": "my-demo-app-android-appium-kotlin",
+  "private": true,
+  "description": "Pinned Appium server and UiAutomator2 driver for the test suite",
+  "scripts": {
+    "appium": "appium"
+  },
+  "devDependencies": {
+    "appium": "4.1.0",
+    "appium-uiautomator2-driver": "10.7.1"
+  }
+}
